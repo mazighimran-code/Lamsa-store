@@ -1,1 +1,235 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LAMSA | Luxury Store</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Georgia,serif;
+background:#F7F4EF;
+color:#38251F;
+}
+header{
+background:#38251F;
+color:#F7F4EF;
+padding:22px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo{
+font-size:30px;
+letter-spacing:6px;
+color:#C6A15B;
+font-weight:bold;
+}
+nav a{
+color:#F7F4EF;
+text-decoration:none;
+margin-left:18px;
+font-size:14px;
+}
+.hero{
+min-height:75vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:40px 20px;
+background:linear-gradient(135deg,#38251F,#641D32);
+color:#F7F4EF;
+}
+.hero h1{
+font-size:65px;
+letter-spacing:8px;
+color:#C6A15B;
+margin-bottom:20px;
+}
+.hero p{
+font-size:19px;
+margin-bottom:30px;
+}
+.btn{
+display:inline-block;
+background:#C6A15B;
+color:#38251F;
+padding:15px 35px;
+text-decoration:none;
+font-weight:bold;
+border-radius:3px;
+}
+section{
+padding:65px 7%;
+text-align:center;
+}
+h2{
+font-size:34px;
+margin-bottom:18px;
+}
+.subtitle{
+color:#777;
+margin-bottom:35px;
+}
+.categories{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:22px;
+}
+.category{
+background:#38251F;
+color:#F7F4EF;
+padding:55px 15px;
+border:1px solid #C6A15B;
+}
+.category h3{
+color:#C6A15B;
+font-size:25px;
+margin-bottom:12px;
+}
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+.product{
+background:white;
+padding:25px;
+border:1px solid #eee;
+}
+.product .symbol{
+font-size:65px;
+padding:25px;
+background:#F7F4EF;
+margin-bottom:15px;
+}
+.product h3{margin-bottom:10px}
+.product p{color:#777;margin-bottom:15px}
+.product button{
+background:#38251F;
+color:white;
+border:0;
+padding:12px 20px;
+cursor:pointer;
+}
+.about{
+background:#EAE4DB;
+line-height:1.8;
+}
+footer{
+background:#38251F;
+color:#F7F4EF;
+text-align:center;
+padding:30px 15px;
+}
+footer span{color:#C6A15B}
+@media(max-width:600px){
+header{flex-direction:column;gap:15px}
+nav a{margin:5px;font-size:12px}
+.hero h1{font-size:42px}
+.hero p{font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">LAMSA</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#shop">Shop</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div>
+<h1>LAMSA</h1>
+<p>Elegance is in every detail.</p>
+<a href="#shop" class="btn">DISCOVER COLLECTION</a>
+</div>
+</div>
+
+<section>
+<h2>Our Collections</h2>
+<p class="subtitle">Luxury for everyone.</p>
+<div class="categories">
+<div class="category">
+<h3>Men</h3>
+<p>Modern masculine elegance.</p>
+</div>
+<div class="category">
+<h3>Women</h3>
+<p>Beauty meets sophistication.</p>
+</div>
+<div class="category">
+<h3>Accessories</h3>
+<p>Complete your style.</p>
+</div>
+</div>
+</section>
+
+<section id="shop">
+<h2>Featured Products</h2>
+<p class="subtitle">Discover the LAMSA selection.</p>
+<div class="products">
+<div class="product">
+<div class="symbol">⌚</div>
+<h3>Luxury Watch</h3>
+<p>Elegant timeless style</p>
+<button onclick="order('Luxury Watch')">Order Now</button>
+</div>
+<div class="product">
+<div class="symbol">👜</div>
+<h3>Luxury Bag</h3>
+<p>Classic elegance</p>
+<button onclick="order('Luxury Bag')">Order Now</button>
+</div>
+<div class="product">
+<div class="symbol">🕶️</div>
+<h3>Premium Glasses</h3>
+<p>Modern sophistication</p>
+<button onclick="order('Premium Glasses')">Order Now</button>
+</div>
+<div class="product">
+<div class="symbol">💍</div>
+<h3>Elegant Jewelry</h3>
+<p>Beauty in every detail</p>
+<button onclick="order('Elegant Jewelry')">Order Now</button>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<h2>About LAMSA</h2>
+<p>
+LAMSA is a Moroccan luxury-inspired brand.
+Our mission is to bring elegance, quality
+and timeless style to everyone.
+</p>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p class="subtitle">Welcome to the world of LAMSA.</p>
+<a class="btn" href="https://wa.me/212610619185">CONTACT ON WHATSAPP</a>
+</section>
+
+<footer>
+<p>© 2026 <span>LAMSA</span> — Luxury in Every Detail.</p>
+<p>Made with elegance in Morocco.</p>
+</footer>
+
+<script>
+function order(product){
+let message="Hello LAMSA, I want to order: "+product;
+window.open("https://wa.me/212610619185?text="+encodeURIComponent(message),"_blank");
+}
+</script>
+
+</body>
+</html>
